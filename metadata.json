@@ -1,0 +1,6 @@
+{
+  "name": "My Tasks",
+  "description": "A minimal dark-mode task manager built with React and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
